@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "name": "pawdolo",
+  "cleanUrls": true,
+  "framework": null,
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
